@@ -24,7 +24,6 @@ FEEDS = {
     "CNBC Markets": "https://www.cnbc.com/id/15839069/device/rss/rss.html",
     "CNBC Economy": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
     "MarketWatch Pulse": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
-    "FXStreet": "https://www.fxstreet.com/rss",
     "Cointelegraph": "https://cointelegraph.com/rss",
     "Investing.com Commodities": "https://www.investing.com/rss/news_11.rss",
     "Investing.com Forex": "https://www.investing.com/rss/news_1.rss",
