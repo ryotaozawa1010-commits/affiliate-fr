@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -34,7 +35,17 @@ UA = "Mozilla/5.0 (news-digest; +https://github.com/ryotaozawa1010-commits/affil
 MAX_PER_FEED = 15
 LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "30"))
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = os.environ.get("GROQ_MODEL") or "llama-3.3-70b-versatile"
+GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models"
+# 上から順に、Groq で今使えるものを選ぶ（モデルは予告なく廃止されるため）
+PREFERRED_MODELS = [
+    "llama-3.3-70b-versatile",
+    "openai/gpt-oss-120b",
+    "meta-llama/llama-4-maverick-17b-128e-instruct",
+    "meta-llama/llama-4-scout-17b-16e-instruct",
+    "openai/gpt-oss-20b",
+    "llama-3.1-8b-instant",
+]
+GROQ_MODEL = os.environ.get("GROQ_MODEL") or ""
 OUT_DIR = Path(os.environ.get("NEWS_OUT_DIR", "news"))
 KEEP_FILES = 30
 
@@ -125,25 +136,70 @@ Headlines:
 """
 
 
-def groq_summary(items: list[dict], key: str) -> str:
+def _groq_request(url: str, key: str, body: dict | None = None) -> dict:
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(body).encode() if body is not None else None,
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": UA},
+    )
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def pick_models(key: str) -> list[str]:
+    """使える候補を優先順に返す。一覧が取れなければ固定の順で試す。"""
+    first = [GROQ_MODEL] if GROQ_MODEL else []
+    try:
+        ids = {m.get("id") for m in _groq_request(GROQ_MODELS_URL, key).get("data", [])}
+    except Exception:
+        return first + PREFERRED_MODELS
+    avail = [m for m in PREFERRED_MODELS if m in ids]
+    if not avail:  # 知らない名前しか無ければ、テキスト用らしいものを1つ
+        avail = sorted(i for i in ids if i and not re.search(r"whisper|tts|guard|vision|prompt", i))[:1]
+    return first + [m for m in avail if m not in first]
+
+
+def _describe_http_error(e: Exception) -> str:
+    if isinstance(e, urllib.error.HTTPError):
+        try:
+            detail = e.read().decode("utf-8", "replace")
+            detail = json.loads(detail).get("error", {}).get("message", detail)
+        except Exception:
+            detail = ""
+        detail = re.sub(r"gsk_[A-Za-z0-9]+", "gsk_***", str(detail))[:160]
+        return f"HTTP {e.code} {detail}".strip()
+    return type(e).__name__
+
+
+def groq_summary(items: list[dict], key: str) -> tuple[str, str]:
     lines = []
     for n, i in enumerate(items[:80], 1):
         t = i["time"].strftime("%m-%d %H:%M") if i["time"] else "--"
         lines.append(f"[{n}] {t} {i['source']}: {i['title']}")
-    body = {
-        "model": GROQ_MODEL,
-        "temperature": 0.1,
-        "max_tokens": 1200,
-        "messages": [{"role": "user", "content": PROMPT + "\n".join(lines)}],
-    }
-    req = urllib.request.Request(
-        GROQ_URL,
-        data=json.dumps(body).encode(),
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": UA},
-    )
-    with urllib.request.urlopen(req, timeout=60) as r:
-        data = json.load(r)
-    return data["choices"][0]["message"]["content"].strip()
+    errors = []
+    for model in pick_models(key)[:3]:
+        body = {
+            "model": model,
+            "temperature": 0.1,
+            "max_tokens": 1200,
+            "messages": [{"role": "user", "content": PROMPT + "\n".join(lines)}],
+        }
+        if "gpt-oss" in model:  # 考える分で出力枠を使い切らないように
+            body["reasoning_effort"] = "low"
+            body["max_tokens"] = 2500
+        try:
+            data = _groq_request(GROQ_URL, key, body)
+            text = (data["choices"][0]["message"].get("content") or "").strip()
+            if not text:
+                raise ValueError("空の応答")
+            return text, model
+        except Exception as e:
+            msg = _describe_http_error(e)
+            errors.append(f"{model}: {msg}")
+            print(f"Groq 失敗 {model}: {msg}", file=sys.stderr)
+            if isinstance(e, urllib.error.HTTPError) and e.code in (401, 403):
+                break  # キーの問題なら別モデルでも同じ
+    raise RuntimeError(" / ".join(errors) or "候補モデルなし")
 
 
 def build_markdown(items, failed, summary, summary_note, now) -> str:
@@ -180,10 +236,10 @@ def main() -> int:
     summary, note = "", "GROQ_API_KEY 未設定のため見出しのみ"
     if key:
         try:
-            summary = groq_summary(items, key)
-            note = f"Groq {GROQ_MODEL}"
+            summary, used = groq_summary(items, key)
+            note = f"Groq {used}"
         except Exception as e:
-            note = f"Groq 失敗（{type(e).__name__}）のため見出しのみ"
+            note = f"Groq 失敗（{e}）のため見出しのみ"
     md = build_markdown(items, failed, summary, note, now)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     (OUT_DIR / "latest.md").write_text(md, encoding="utf-8")
