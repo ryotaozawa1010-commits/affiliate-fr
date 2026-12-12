@@ -1,7 +1,7 @@
-# ニュース一次仕分け 2026-12-12 18:57 UTC
+# ニュース一次仕分け 2026-12-12 19:03 UTC
 
-- 生成: 2026-12-12 18:57 UTC（パリ目安 19:57）／対象: 直近30時間・49本
-- 要約: GROQ_API_KEY 未設定のため見出しのみ
+- 生成: 2026-12-12 19:03 UTC（パリ目安 20:03）／対象: 直近30時間・48本
+- 要約: Groq 失敗（HTTPError）のため見出しのみ
 - ⚠️ 価格・水準の出典にしないこと。数値は必ずデータ取得手順のソースで取り直す。
 
 ## LLM要約
@@ -58,4 +58,3 @@
 46. 12-11 13:20 [Investing.com Forex] Canadian dollar remains near 20-month low as Fed rate outlook props up greenback — https://www.investing.com/news/forex-news/canadian-dollar-remains-near-20month-low-as-fed-rate-outlook-props-up-greenback-5082025
 47. 12-11 13:20 [Investing.com Forex] Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI — https://www.investing.com/news/forex-news/citi-advocates-buying-usdcad-after-dovish-boc-elevated-us-cpi-5082024
 48. 12-11 13:15 [Cointelegraph] Robinhood event contracts increase 117% as crypto trading volume nearly halves — https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-49. 12-11 13:02 [Investing.com Forex] Bonds rally worldwide as AI funding scare sends investors running for safety — https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097
