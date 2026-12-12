@@ -23,11 +23,13 @@ from pathlib import Path
 FEEDS = {
     "CNBC Markets": "https://www.cnbc.com/id/15839069/device/rss/rss.html",
     "CNBC Economy": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
-    "MarketWatch": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
-    "FXStreet": "https://www.fxstreet.com/rss/news",
-    "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "MarketWatch Pulse": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
+    "FXStreet": "https://www.fxstreet.com/rss",
+    "Cointelegraph": "https://cointelegraph.com/rss",
     "Investing.com Commodities": "https://www.investing.com/rss/news_11.rss",
     "Investing.com Forex": "https://www.investing.com/rss/news_1.rss",
+    "Investing.com Stocks": "https://www.investing.com/rss/news_25.rss",
+    "Investing.com Economy": "https://www.investing.com/rss/news_14.rss",
 }
 UA = "Mozilla/5.0 (news-digest; +https://github.com/ryotaozawa1010-commits/affiliate-fr)"
 MAX_PER_FEED = 15
