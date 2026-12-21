@@ -1,57 +1,80 @@
-# ニュース一次仕分け 2026-12-20 12:47 UTC
+# ニュース一次仕分け 2026-12-21 20:11 UTC
 
-- 生成: 2026-12-20 12:47 UTC（パリ目安 13:47）／対象: 直近30時間・27本
+- 生成: 2026-12-21 20:11 UTC（パリ目安 21:11）／対象: 直近30時間・48本
 - 要約: Groq openai/gpt-oss-120b
 - ⚠️ 価格・水準の出典にしないこと。数値は必ずデータ取得手順のソースで取り直す。
 
 ## LLM要約
 
 ### 総合（3行以内）  
-地政学リスクとサイバー脅威が高まる中、安全資産への関心が集まり、リスク資産はやや弱含み。  
+米株はAI関連銘柄の上昇で買いが続き、ドルはリスク選好の高まりで弱含み。金はインフレ指標待ちで下落、原油は中東供給懸念で上昇基調。ビットコインは価格下落が続く。
 
 ### 資産別  
-- 金: 強気 — 地政学的緊張（イランのタンカー被害）でリスクオフ需要が高まる [23]  
-- BTC: 弱気 — 量子耐性への不安が投資家心理を抑制 [10]  
-- 米株: 弱気 — OpenAIへの融資要求強化でAI関連株のリスクが上昇 [3]  
-- ドル: 強気 — 地政学リスクと米上院の防衛法案阻止が安全通貨需要を後押し [6]  
-- 原油: 強気 — サウジガス施設への攻撃で中東エネルギー供給不安が拡大 [17]  
+- 金: 弱気 — 金価格がインフレデータ前に下落 [29]  
+- BTC: 弱気 — ビットコインが$45K付近へ下落 [21]  
+- 米株: 強気 — Wall Stが4日連続上昇、AI銘柄が牽引 [6]  
+- ドル: 弱気 — リスク選好拡大でドルが下落・弱含み [2]  
+- 原油: 強気 — タンカー攻撃による供給不安で価格が上昇 [30]  
 
 ### 注目テーマ（最大5つ）  
-- 量子暗号と暗号資産の安全性 — 量子耐性ウォレットの必要性が議論に上る [10]  
-- 米上院の防衛・監視法案動向 — 大規模防衛予算の見送りが市場に与える影響 [6]  
-- 中東海上輸送リスク — イラン・フーシ派の攻撃がエネルギー価格を押し上げる可能性 [23]  
+- AI株ブーム — アルファベット・メタ上昇で米株が牽引 [6]  
+- 中東供給リスク — タンカー攻撃が原油価格を押し上げる [30]  
+- 米ドル弱体化 — リスク選好拡大でドルが下落 [2]  
+- 金価格下落 — インフレ指標前の弱含み [29]  
+- ビットコイン下落トレンド — $45K付近へ下落続く [21]  
 
 ### 要確認（真偽・数値を一次ソースで確かめるべき見出し、最大3つ）  
-- [23] イランがタンカーをミサイルで攻撃したとする報道の正確性  
-- [6] 米上院が「$1.15兆」防衛法案を阻止した具体的内容と影響  
-- [10] 2027年までに量子安全なイーサリアムウォレットが実装可能かどうかの技術的根拠
+- [21] 「Bitcoin falls toward $45K」：実際の価格帯と下落幅を確認  
+- [44] 「Bitcoin slips below $46k after $900M in weekly ETF outflows」：ETF流出額と価格下落の因果関係を検証  
+- [30] 「Oil extends gains as tanker attacks fuel Mideast supply disruption concerns」：タンカー攻撃の具体的影響と供給状況を確認
 
 ## 見出し一覧（新しい順）
 
-1. 12-20 12:30 [CNBC Markets] New Berkshire buys push its Delta stake above 10% — https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html
-2. 12-20 12:15 [Cointelegraph] Here’s what happened in crypto today — https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-3. 12-20 12:06 [Investing.com Stocks] OpenAI faces harsher demands from lenders, FT reports — https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012
-4. 12-20 11:53 [Cointelegraph] Microsoft accelerates post-quantum encryption development: Reuters — https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-5. 12-20 11:01 [Investing.com Stocks] Chinese AI hacking tool fuels surge in attacks on global banks - WSJ — https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982
-6. 12-20 10:25 [Investing.com Economy] U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal — https://www.investing.com/news/economy-news/us-senate-blocks-115-trillion-defense-bill-approves-surveillance-renewal-5096963
-7. 12-20 10:00 [Investing.com Stocks] Street Calls of the Week — https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5095537
-8. 12-20 09:39 [Investing.com Economy] China resumes gallium shipments to U.S. after more than three years — https://www.investing.com/news/economy-news/china-resumes-gallium-shipments-to-us-after-more-than-three-years-5096945
-9. 12-20 09:30 [Investing.com Commodities] China records first shipment of gallium to the US since 2023 — https://www.investing.com/news/commodities-news/china-records-first-shipment-of-gallium-to-the-us-since-2023-5096944
-10. 12-20 09:05 [Cointelegraph] Ethereum wallets should be quantum-safe without moving funds in 2027 — https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-11. 12-20 09:00 [Investing.com Stocks] 5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy — https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524
-12. 12-20 08:19 [Investing.com Economy] Russia reports fresh attack on Crimea bridge ahead of holiday ceasefire — https://www.investing.com/news/economy-news/russia-reports-fresh-attack-on-crimea-bridge-ahead-of-holiday-ceasefire-5096914
-13. 12-20 08:06 [Investing.com Stocks] Senate confirms Trump’s CFPB choice Johnson and other nominees — https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873
-14. 12-20 07:43 [Cointelegraph] Korean crypto investors feeling quantum anxiety as they near retirement: Report — https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-15. 12-20 07:24 [Investing.com Stocks] US Senate defeats Mufarrige to serve on Federal Trade Commission — https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893
-16. 12-20 07:01 [Investing.com Economy] U.S. Senate confirms Trump’s CFPB pick as major workforce cuts loom — https://www.investing.com/news/economy-news/us-senate-confirms-trumps-cfpb-pick-as-major-workforce-cuts-loom-5096887
-17. 12-20 06:19 [Investing.com Economy] Saudi gas facility hit as escalating Houthi attacks threaten Gulf energy trade — https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862
-18. 12-20 03:56 [Investing.com Economy] Australia’s Home Affairs department hit as nationwide cyberattacks intensify — https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791
-19. 12-20 03:14 [Investing.com Stocks] SpaceX is rewriting the rules of the space industry. Which stocks could benefit? — https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755
-20. 12-20 02:32 [Investing.com Stocks] Hong Kong’s IPO boom stalls as more than 600 companies await listings — https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730
-21. 12-20 01:45 [Investing.com Stocks] Wall Street bets on Chinese stock market recovery after bruising 2026 selloff — https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706
-22. 12-20 00:56 [Investing.com Stocks] Japan moves to revive options market as single-stock trading nearly doubles — https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680
-23. 12-19 22:43 [Investing.com Economy] Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports — https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549
-24. 12-19 21:54 [Investing.com Economy] Israel’s biggest protest yet erupts since Eisenkot took office — https://www.investing.com/news/economy-news/israels-biggest-protest-yet-erupts-since-eisenkot-took-office-5096582
-25. 12-19 21:28 [Investing.com Economy] Trump says documents to be released in weeks, extends task force to Jan. 28 — https://www.investing.com/news/economy-news/trump-says-documents-to-be-released-in-weeks-extends-task-force-to-jan-28-5096576
-26. 12-19 20:33 [Investing.com Economy] Melania Trump hits back at Massie over Epstein files claims, demands proof — https://www.investing.com/news/economy-news/melania-trump-hits-back-at-massie-over-epstein-files-claims-demands-proof-5096563
-27. 12-19 14:12 [Investing.com Commodities] Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks — https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341
+1. 12-21 20:02 [Investing.com Stocks] Canadian yields climb amid move to equities from bonds as 2026 winds down — https://www.investing.com/news/stock-market-news/canadian-yields-climb-amid-move-to-equities-from-bonds-as-2026-winds-down-5098776
+2. 12-21 20:01 [Investing.com Economy] Dollar dips as improving risk appetite lifts stocks — https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373
+3. 12-21 20:00 [Investing.com Stocks] Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary — https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599
+4. 12-21 20:00 [Investing.com Stocks] California sues DraftKings, accuses it of running illegal sports gambling platform — https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775
+5. 12-21 19:48 [Investing.com Stocks] Anthropic launches two AI models amid safety policy backlash — https://www.investing.com/news/stock-market-news/anthropic-launches-two-ai-models-amid-safety-policy-backlash-5098762
+6. 12-21 19:48 [Investing.com Stocks] Wall St eyes fourth day of gains as Alphabet, Meta climb — https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760
+7. 12-21 19:45 [Investing.com Forex] Loonie kicks off the week on a positive note amid dip in the U.S. dollar — https://www.investing.com/news/forex-news/loonie-kicks-off-the-week-on-a-positive-note-amid-dip-in-the-us-dollar-5098757
+8. 12-21 19:42 [Investing.com Stocks] OpenAI offers select firms access to powerful internal AI models days after agents go off-script — https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357
+9. 12-21 19:34 [Investing.com Stocks] Anthropic shares sink on Nasdaq 100 debut as ’DeClaude’ calls spread — https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606
+10. 12-21 19:25 [Cointelegraph] BlackRock, VanEck funds rank highest in Solana token risk assessment — https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+11. 12-21 19:18 [Investing.com Stocks] Anthropic revises Claude Constitution to curb AI agent misuse — https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714
+12. 12-21 19:07 [Investing.com Stocks] AMD, Roblox among market cap stock movers on Monday — https://www.investing.com/news/stock-market-news/amd-roblox-among-market-cap-stock-movers-on-monday-93CH-5098741
+13. 12-21 19:00 [Investing.com Stocks] CB consumer confidence headlines Tuesday’s US economic calendar — https://www.investing.com/news/stock-market-news/cb-consumer-confidence-headlines-tuesdays-us-economic-calendar-93CH-5098739
+14. 12-21 19:00 [Investing.com Economy] Wall Street higher as investors eye AI, inflation risks — https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374
+15. 12-21 18:50 [Investing.com Economy] Democrats prepare early push to restore Obamacare subsidies, WSJ reports — https://www.investing.com/news/economy-news/democrats-prepare-early-push-to-restore-obamacare-subsidies-wsj-reports-5098729
+16. 12-21 18:48 [Investing.com Commodities] Oil prices choppy as market assesses Middle East attacks and supply expectations — https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399
+17. 12-21 18:36 [Investing.com Commodities] Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting — https://www.investing.com/news/commodities-news/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-5098631
+18. 12-21 18:30 [Investing.com Economy] NY Fed survey finds wage needed to accept new job at record high — https://www.investing.com/news/economy-news/ny-fed-survey-finds-wage-needed-to-accept-new-job-at-record-high-5098719
+19. 12-21 18:27 [CNBC Markets] Goldman and two other banks see a solar rebound in 2027. Here are their stock picks — https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html
+20. 12-21 18:26 [Cointelegraph] Bitmine reaches 5% of Ether supply despite $11B in paper losses — https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+21. 12-21 17:42 [Cointelegraph] Bitcoin falls toward $45K as Iran vows to break US naval blockade — https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+22. 12-21 17:07 [Investing.com Economy] Exclusive-US bank regulators shelve long-awaited liquidity rules, sources say — https://www.investing.com/news/economy-news/exclusiveus-bank-regulators-shelve-longawaited-liquidity-rules-sources-say-5097796
+23. 12-21 17:06 [Investing.com Economy] Analysis-Another record wave of borrowing could shake global markets in 2027 — https://www.investing.com/news/economy-news/analysisanother-record-wave-of-borrowing-could-shake-global-markets-in-2027-5097460
+24. 12-21 16:48 [Cointelegraph] TAC bridge suffers 3rd security breach of 2026 as token plunges 88% — https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+25. 12-21 15:54 [Investing.com Commodities] Saddam Haftar to take over as Libya’s eastern military chief, cementing family hold on power, official says — https://www.investing.com/news/commodities-news/saddam-haftar-to-take-over-from-his-father-as-libyas-eastern-military-chief-lawmakers-and-local-media-say-5098562
+26. 12-21 15:41 [Investing.com Economy] US Senate confirms key Treasury Department officials — https://www.investing.com/news/economy-news/us-senate-confirms-key-treasury-department-officials-5098598
+27. 12-21 15:09 [CNBC Markets] Trader who made $300 million timing March low makes new bullish S&P 500 bet — https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html
+28. 12-21 14:49 [Investing.com Economy] Spain’s PP to lead both houses of parliament after agreement with far-right Vox — https://www.investing.com/news/economy-news/spains-pp-to-lead-both-houses-of-parliament-after-agreement-with-farright-vox-5098515
+29. 12-21 14:30 [Investing.com Commodities] Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus — https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375
+30. 12-21 14:25 [Investing.com Commodities] Oil extends gains as tanker attacks fuel Mideast supply disruption concerns — https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436
+31. 12-21 14:18 [Investing.com Economy] Eurozone bond yields rise amid ECB rate hike bets, renewed risk appetite — https://www.investing.com/news/economy-news/eurozone-bond-yields-rise-amid-ecb-rate-hike-bets-renewed-risk-appetite-5097894
+32. 12-21 14:10 [Investing.com Forex] U.S. dollar weakens amid increased risk appetite, upcoming inflation data — https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459
+33. 12-21 14:08 [Cointelegraph] Here’s what happened in crypto today — https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+34. 12-21 13:51 [Cointelegraph] Aptos community approves post-quantum signatures with 100% support — https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+35. 12-21 13:48 [Investing.com Economy] EU investigators to arrive in Serbia to probe deadly munitions factory blast — https://www.investing.com/news/economy-news/eu-investigators-to-arrive-in-serbia-to-probe-deadly-munitions-factory-blast-5097723
+36. 12-21 13:28 [Cointelegraph] Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M — https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+37. 12-21 12:53 [Cointelegraph] Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards — https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+38. 12-21 12:14 [Cointelegraph] Coinbase, Kakao Pay partner on Korean won stablecoin business — https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+39. 12-21 12:08 [Investing.com Commodities] European natural gas prices drop as mild weather eases storage drawdown worries — https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015
+40. 12-21 10:42 [Investing.com Commodities] Brazil’s top corn ethanol producers burned wood from the Amazon rainforest — https://www.investing.com/news/commodities-news/brazils-top-corn-ethanol-producers-burned-wood-from-the-amazon-rainforest-5097706
+41. 12-21 10:42 [Investing.com Forex] Sterling today: Pound edges up as dollar eases into holiday week — https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738
+42. 12-21 10:32 [Cointelegraph] US Senate confirms four new SEC, CFTC commissioners — https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+43. 12-21 10:22 [Cointelegraph] Late Ondo founder’s mother wins key ruling in battle for control: Report — https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+44. 12-21 10:08 [Cointelegraph] Bitcoin slips below $46k after $900M in weekly ETF outflows — https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+45. 12-21 09:00 [Cointelegraph] Bitget secures MiCA license in Austria, eyes European expansion — https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+46. 12-21 07:32 [Investing.com Commodities] Russia’s LNG output set to hold steady in 2026 — https://www.investing.com/news/commodities-news/russias-lng-output-set-to-hold-steady-in-2026-93CH-5097584
+47. 12-21 03:52 [Cointelegraph] Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate — https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+48. 12-21 01:32 [Cointelegraph] Microsoft CEO warns AI risks tipping the scales in favor of hackers — https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
